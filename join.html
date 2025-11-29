@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodlivery | Join Us</title>
+    <link rel="stylesheet" href="styles2.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">Foodlivery</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="info.html">Info</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#join-form">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Join Hero -->
+    <div class="hero-content" style="padding: 80px 5%; background-image: url('/pics/back img.png');">
+        <h1>Join Foodlivery Today</h1>
+        <p>Become part of a fast-growing delivery network.</p>
+        <a href="#join-form" class="btn-primary btn-large">Get Started</a>
+    </div>
+
+    <!-- Join Form Section -->
+    <section class="restaurants" id="join-form" style="padding-top: 80px;">
+        <h2>Create Your Account</h2>
+        <p style="max-width:800px; margin:10px auto 30px;">
+            Fill out the form below to get started with Foodlivery.  
+            Whether you're a customer, restaurant partner, or courier — we’d love to have you.
+        </p>
+
+        <!-- Form Box -->
+        <div style="
+            background:white;
+            max-width:600px;
+            margin:0 auto;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        ">
+
+            <form>
+
+                <div style="margin-bottom:15px;">
+                    <label for="name" style="font-weight:bold;">Full Name</label><br>
+                    <input type="text" id="name" required
+                        style="width:100%; padding:10px; margin-top:5px; border-radius:5px; border:1px solid #ccc;">
+                </div>
+
+                <div style="margin-bottom:15px;">
+                    <label for="email" style="font-weight:bold;">Email Address</label><br>
+                    <input type="email" id="email" required
+                        style="width:100%; padding:10px; margin-top:5px; border-radius:5px; border:1px solid #ccc;">
+                </div>
+
+                <div style="margin-bottom:15px;">
+                    <label for="password" style="font-weight:bold;">Password</label><br>
+                    <input type="password" id="password" required
+                        style="width:100%; padding:10px; margin-top:5px; border-radius:5px; border:1px solid #ccc;">
+                </div>
+
+                <div style="margin-bottom:20px;">
+                    <label for="role" style="font-weight:bold;">Joining As</label><br>
+                    <select id="role" required
+                        style="width:100%; padding:10px; margin-top:5px; border-radius:5px; border:1px solid #ccc;">
+                        <option value="">Select an option</option>
+                        <option value="customer">Customer</option>
+                        <option value="restaurant">Restaurant Partner</option>
+                        <option value="courier">Delivery Driver</option>
+                    </select>
+                </div>
+
+                <button class="btn-primary btn-large" type="submit">Join Now</button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="restaurants" style="padding-top: 50px;">
+        <h2>Why Join Foodlivery?</h2>
+
+        <div class="restaurants-container">
+
+            <div class="restaurant-item">
+                <h3>Grow Your Business</h3>
+                <p>Restaurants gain more customers and visibility.</p>
+            </div>
+
+            <div class="restaurant-item">
+                <h3>Earn More</h3>
+                <p>Couriers get flexible hours and competitive pay.</p>
+            </div>
+
+            <div class="restaurant-item">
+                <h3>Enjoy Fast Delivery</h3>
+                <p>Customers get meals delivered quickly and safely.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="site-footer">
+  <div class="footer-inner">
+
+    <!-- Left: Copyright -->
+    <div class="footer-left">
+      © 2025 Foodlivery. All rights reserved.
+    </div>
+
+    <!-- Center: social links -->
+    <div class="footer-center">
+
+        <!-- Instagram -->
+        <a class="social-item" href="https://instagram.com" target="_blank">
+            <span class="icon">
+            <svg viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="2"/>
+                <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+                <circle cx="17" cy="7" r="1.2" fill="currentColor"/>
+            </svg>
+            </span>
+            <span class="label">Instagram</span>
+        </a>
+
+        <!-- Facebook -->
+        <a class="social-item" href="https://facebook.com" target="_blank">
+            <span class="icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M22 12.07C22 6.49 17.52 2 11.93 2S2 6.49 2 12.07c0 4.99 3.66 9.13 8.44 9.93v-7.03H8.07v-2.9h2.37V9.41c0-2.35 1.4-3.66 3.54-3.66 1.03 0 2.11.18 2.11.18v2.32h-1.19c-1.17 0-1.54.73-1.54 1.48v1.77h2.62l-.42 2.9h-2.2V22c4.78-.8 8.44-4.94 8.44-9.93z"/>
+                </svg>
+
+            </span>
+            <span class="label">Facebook</span>
+                </a>
+
+            </div>
+
+        <!-- Right spacer -->
+        <div class="footer-right"></div>
+
+    </div>
+    </footer>
+
+</body>
+</html>
